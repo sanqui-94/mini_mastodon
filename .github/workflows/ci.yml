@@ -87,5 +87,6 @@ jobs:
           DATABASE_URL: postgres://postgres:postgres@localhost:5432
           REDIS_URL: redis://localhost:6379/0
         run: |
-          bundle exec rails db:create db:schema:load
+          bundle exec rails db:create db:migrate
           bundle exec rspec
+  
